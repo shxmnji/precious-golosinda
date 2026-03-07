@@ -1,0 +1,69 @@
+body{
+background: linear-gradient(135deg,#667eea,#764ba2);
+font-family: 'Segoe UI', sans-serif;
+color:white;
+}
+
+/* FORM CARD */
+
+.profile-card{
+background: rgba(255,255,255,0.1);
+backdrop-filter: blur(10px);
+padding:40px;
+border-radius:20px;
+width:500px;
+box-shadow:0 10px 30px rgba(0,0,0,0.3);
+}
+
+.profile-card label{
+font-weight:500;
+}
+
+.form-control{
+border-radius:10px;
+border:none;
+padding:10px;
+}
+
+/* BUTTON */
+
+.btn-custom{
+background:#ff7b54;
+border:none;
+padding:12px;
+font-weight:bold;
+border-radius:10px;
+color:white;
+transition:0.3s;
+}
+
+.btn-custom:hover{
+background:#ff5722;
+transform:scale(1.05);
+}
+
+/* PROFILE DISPLAY */
+
+.profile-display{
+text-align:center;
+background: rgba(255,255,255,0.1);
+padding:40px;
+border-radius:20px;
+width:450px;
+backdrop-filter: blur(10px);
+box-shadow:0 10px 30px rgba(0,0,0,0.3);
+}
+
+.profile-img{
+width:150px;
+height:150px;
+border-radius:50%;
+object-fit:cover;
+border:5px solid white;
+margin-bottom:15px;
+}
+
+.bio{
+margin-top:15px;
+font-style:italic;
+}
